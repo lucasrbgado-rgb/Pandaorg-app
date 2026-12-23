@@ -1,0 +1,14 @@
+ROCHA ORG PARA ANDROID (gera o APK no GitHub, sem Android Studio)
+
+1) No GitHub, crie um repositório NOVO chamado Pandaorg-app (pode ser privado).
+2) Suba TODO o conteúdo desta pasta, incluindo as pastas ocultas .github e .gitignore.
+   Dica: se o envio pelo navegador não pegar a pasta .github, use
+   "Add file > Create new file", digite o nome  .github/workflows/build-apk.yml
+   e cole o conteúdo do arquivo build-apk.yml.
+3) Abra a aba "Actions" do repositório > "Gerar APK" > "Run workflow".
+4) Espere uns 5 a 10 minutos. Ao terminar, clique na execução e baixe "Rocha-org-APK" (vem num .zip com o app-debug.apk).
+5) Passe o APK para o celular e instale (o Android pede para permitir "instalar apps desconhecidos").
+6) Antes de usar: no Samsung Health > Configurações > Health Connect (ou "Dados e permissões"), deixe ligado o compartilhamento de exercícios e nutrição com o Health Connect.
+7) No app: Saúde & Treinos > Samsung Health > "Conectar e sincronizar".
+
+Se o build falhar, abra a execução em Actions, copie a mensagem de erro e envie ao Claude.

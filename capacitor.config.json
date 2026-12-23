@@ -1,0 +1,10 @@
+{
+  "appId": "br.com.rochaorg.app",
+  "appName": "Rocha org",
+  "webDir": "www",
+  "server": {
+    "url": "https://lucasrbgado-rgb.github.io/Pandaorg/",
+    "androidScheme": "https",
+    "allowNavigation": ["lucasrbgado-rgb.github.io"]
+  }
+}
